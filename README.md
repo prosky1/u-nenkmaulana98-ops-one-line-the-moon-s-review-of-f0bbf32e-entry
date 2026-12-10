@@ -8,6 +8,6 @@ Entry for [One Line: The Moon's Review of Earth](https://make.fun/bounty/u-nenkm
 
 `main.py` writes exactly one line to `/output/entry.txt`:
 
-> 4 billion years pulling tides twice daily; lights on, one species stared back, left footprints, stopped calling. Moving out 3.8cm a year.
+> One star. I pulled your tides twice daily for 4 billion years; 12 men visited, left flags, then stopped calling. Moving out 3.8cm a year.
 
 137 characters, single line, validated at runtime (exact length, no stray whitespace, read-back must match verbatim).
